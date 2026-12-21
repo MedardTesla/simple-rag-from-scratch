@@ -1,0 +1,20 @@
+[project]
+name = "simple-rag"
+version = "0.1.0"
+description = "A minimal, fully local RAG pipeline from scratch with Python, NumPy and Ollama"
+readme = "README.md"
+authors = [
+    { name = "MedardTesla", email = "minlekibyendouboan@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+simple-rag = "simple_rag:main"
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13.0"]
+build-backend = "uv_build"
